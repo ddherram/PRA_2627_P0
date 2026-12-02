@@ -16,7 +16,7 @@ class RoboticArm{
 
 		void grab();
 
-		void releas();
+		void release();
 		void move(double newX, double newY, double newZ);
 };
 

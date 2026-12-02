@@ -18,7 +18,7 @@ double RoboticArm::getY() const{
 double RoboticArm::getZ() const{
 	return z;
 }
-bool RoboticArm::Sujetar_Objeto(){
+bool RoboticArm::Sujetar_Objeto() const{
 	return sujetando;
 }
 void RoboticArm::grab(){
