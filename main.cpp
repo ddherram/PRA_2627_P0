@@ -8,7 +8,7 @@ int main(){
 	cout <<"Posición actual -> X: "<< brazo.getX()
 	     <<", Y: "<< brazo.getY()
 	     <<", Z: "<< brazo.getZ() <<endl;
-	cout <<"Sujetando objeto: " << (brazo.Sujetando_Objeto() ? "Sí" : "No") <<endl;
+	cout <<"Sujetando objeto: " << (brazo.Sujetar_Objeto() ? "Sí" : "No") <<endl;
 	cout <<"------------------------------------------------" << endl;
 
 	cout << "Moviendo el brazo a una posición" << endl;
@@ -22,7 +22,7 @@ int main(){
 	cout <<"Nueva Posición -> X: "<< brazo.getX()
              <<", Y: "<< brazo.getY()
              <<", Z: "<< brazo.getZ() <<endl;
-        cout <<"Sujetando objeto: " << (brazo.Sujetando_Objeto() ? "Sí" : "No") <<endl;
+        cout <<"Sujetando objeto: " << (brazo.Sujetar_Objeto() ? "Sí" : "No") <<endl;
         cout <<"------------------------------------------------" << endl;
 
 	return 0;
